@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101f41"><meta name="description" content="Support community donation drives with Princess Unlimited Foundation."><title>Princess Unlimited Foundation | About</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script><script>
+(() => {
+  const root = document.documentElement;
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (motion.matches) return;
+  const start = performance.now();
+  root.classList.add('page-is-loading');
+  let dismissTimer;
+  const deadline = window.setTimeout(dismiss, 2200);
+
+  function dismiss() {
+    window.clearTimeout(deadline);
+    window.clearTimeout(dismissTimer);
+    root.classList.remove('page-is-loading');
+  }
+
+  window.addEventListener('load', () => {
+    if (root.classList.contains('page-is-loading')) {
+      dismissTimer = window.setTimeout(dismiss, Math.max(0, 490 - (performance.now() - start)));
+    }
+  }, { once: true });
+  window.addEventListener('pagehide', dismiss, { once: true });
+  motion.addEventListener('change', dismiss, { once: true });
+})();
+</script>
+</head>
+<body id="top">
+<div class="page-loader" aria-hidden="true">
+  <div class="page-loader-panel">
+    <svg class="page-loader-symbol" viewBox="0 0 120 54" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+      <path class="page-loader-track" d="M60 27 C51 17 44 9 31 9 C20 9 11 17 11 27 S20 45 31 45 C44 45 51 37 60 27 S76 9 89 9 C100 9 109 17 109 27 S100 45 89 45 C76 45 69 37 60 27 Z" pathLength="100"/>
+      <path class="page-loader-trail" d="M60 27 C51 17 44 9 31 9 C20 9 11 17 11 27 S20 45 31 45 C44 45 51 37 60 27 S76 9 89 9 C100 9 109 17 109 27 S100 45 89 45 C76 45 69 37 60 27 Z" pathLength="100"/>
+      <path class="page-loader-light" d="M60 27 C51 17 44 9 31 9 C20 9 11 17 11 27 S20 45 31 45 C44 45 51 37 60 27 S76 9 89 9 C100 9 109 17 109 27 S100 45 89 45 C76 45 69 37 60 27 Z" pathLength="100"/>
+    </svg>
+  </div>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<nav class="nav-left" aria-label="Foundation"><a href="/about/" aria-current="page">About</a><a href="/projects/">Projects</a></nav>
+<div class="header-center"><a href="/" class="brand"><img src="/assets/logo.png" alt="Princess Unlimited Foundation home"></a><a class="btn btn-navy" href="/get-involved/#contribute">Donate<span class="donate-motion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a></div>
+<nav class="nav-right" aria-label="Community"><a href="/impact/">Impact</a><a href="/stories/">Stories</a></nav>
+</div></header>
+<main id="main" class="inner-page">
+<section class="wrap section about" id="about"><div><h1 class="page-title">About the foundation</h1><p>We work with schools, orphanages and community organisations to find out what they need. Then we publish a wishlist, collect donations and deliver the items directly.</p><a class="textlink" href="/projects/">See what’s needed</a></div><figure><img src="/assets/about.webp" alt="People reaching out to one another at a community gathering" loading="lazy"></figure></section>
+</main>
+<footer><div class="wrap footer-main"><div><a class="brand footer-logo" href="/"><img src="/assets/logo.png" alt="Princess Unlimited Foundation"></a><p>Community donation drives in South Africa.</p></div><nav aria-label="Footer navigation"><a href="/about/" aria-current="page">About us</a><a href="/projects/">Projects</a><a href="/impact/">Our impact</a><a href="/stories/">Stories</a><a href="/get-involved/">Get involved</a></nav><div><strong>Get in touch</strong><a href="mailto:hello@princessunlimited.org">hello@princessunlimited.org</a></div></div><div class="wrap footer-end">© 2026 Princess Unlimited Foundation <a href="#top">Back to top</a></div></footer>
+<dialog id="popup" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><form method="dialog"><button type="submit" aria-label="Close popup">×</button></form></div><div id="dialog-body"></div></dialog>
+</body></html>
